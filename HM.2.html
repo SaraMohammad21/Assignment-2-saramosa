@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1>Student Registration</h1>
+
+    <form action="/register" method="POST" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Personal Info</legend>
+ 
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name:"
+                   required minlength="3" maxlength="50"><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter Your Email:" required><br><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" placeholder="Enter Your password"
+                   required minlength="6"><br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required><br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Academic Info</legend>
+
+            <label for="major">Major:</label><br>
+            <select id="major" name="major" required>
+                <option value="">-- Select Major --</option>
+                <option value="cs">Computer Science</option>
+                <option value="it">Information Technology</option>
+                <option value="mis">Management Information Systems</option>
+            </select><br><br>
+
+            <label for="skill">Computer Skills:</label><br>
+            <input type="range" id="skill" name="skill"
+                   min="1" max="10" value="5"><br><br>
+
+            <label for="photo">Profile Photo:</label><br>
+            <input type="file" id="photo" name="photo"
+                   accept="image/*">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Additional Info</legend>
+
+            <label for="bio">Tell us about yourself:</label><br>
+            <textarea id="bio" name="bio"
+                      rows="4" cols="50"
+                      maxlength="300"></textarea><br><br>
+
+            <label>Interests:</label><br>
+            <input type="checkbox" id="reading" name="interest" value="reading">
+            <label for="reading">Reading</label>
+
+            <input type="checkbox" id="sports" name="interest" value="sports">
+            <label for="sports">Sports</label>
+
+            <input type="checkbox" id="music" name="interest" value="music">
+            <label for="music">Music</label>
+            <br><br>
+
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to Terms &amp; Conditions</label>
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Clear Form</button>
+
+    </form>
+
+</body>
+</html>
